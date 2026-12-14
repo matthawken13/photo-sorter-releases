@@ -1,12 +1,12 @@
 {
   "BBH": {
-    "version": "1.9.3",
-    "notes": "Open older sorted SSD folders with Video or Videos branches, recover existing categories and trip leaders, and review any unallocated Best Of clips before uploading.",
+    "version": "1.9.4",
+    "notes": "Photo Sorter suggests similar destinations and trip leader names, checks Google Drive again before upload, and asks for approval before creating folders.",
     "url": "https://drive.google.com/drive/folders/1coWkUsPco14ZDcrXffa7Kgp1Ig_CDSQc"
   },
   "WW": {
-    "version": "1.9.3",
-    "notes": "Open older sorted SSD folders with Video or Videos branches, recover existing categories and trip leaders, and review any unallocated Best Of clips before uploading.",
+    "version": "1.9.4",
+    "notes": "Photo Sorter suggests similar destinations and trip leader names, checks Google Drive again before upload, and asks for approval before creating folders.",
     "url": "https://drive.google.com/drive/folders/116jQaUod54q9dzS6ReB5gwc1fvzkX9eP"
   }
 }
